@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <title>Simple Calculator</title>
+    <style>
+        body {
+            background-color: rgb(31, 1, 1);
+            font-family: cursive;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .calculator {
+            background: #222;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 20px rgba(255, 255, 255, 0.2);
+            text-align: center;
+            color: white;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 220px;
+            height: 40px;
+            font-size: 18px;
+            text-align: right;
+            margin-bottom: 15px;
+            border: none;
+            outline: none;
+            padding: 10px;
+            border-radius: 5px;
+            color: black;
+            background-color: #666;
+        }
+
+        button {
+            width: 50px;
+            height: 50px;
+            margin: 5px;
+            font-size: 18px;
+            border: none;
+            border-radius: 10px;
+            background-color: #444;
+            color: white;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background-color: #666;
+        }
+
+        .equal {
+            background-color: #00b894;
+        }
+
+        .clear {
+            background-color: #d63031;
+        }
+    </style>
+
+    <body>
+        
+        <div class="calculator">
+            <h1>Calculator</h1>
+            <input type="text" id="display" disabled><br>
+
+            <div>
+               
+                 <button onclick="press('1')">1</button>
+                  <button onclick="press('2')">2</button>
+                   <button onclick="press('3')">3</button>
+                   <button onclick="press('+')">+</button>
+                   <br>
+                    
+
+                     <button onclick="press('4')">4</button>
+                      <button onclick="press('5')">5</button>
+                       <button onclick="press('6')">6</button>
+                        <button onclick="press('-')">-</button><br>
+
+                         <button onclick="press('7')">7</button>
+                          <button onclick="press('8')">8</button>
+                           <button onclick="press('9')">9</button>
+                            <button onclick="press('*')">*</button><br>
+
+                             <button onclick="press('/')">/</button>
+                              <button onclick="press('0')">0</button>
+                               <button class="equal" onclick="calculate()">=</button>
+                                <button onclick="press('%')">%</button><br>
+
+                                <button class="clear" onclick="clearDisplay()">C</button>
+            </div>
+
+        </div>
+        <script src="script.js"></script>
+    </body>
+</head>
+</html>
